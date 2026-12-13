@@ -1,132 +1,205 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fareedah Adedayo Sanusi | AI &amp; Automation Systems Builder</title>
-<meta name="description" content="Fareedah Adedayo Sanusi — AI &amp; Automation Systems Builder. I build AI-powered automation systems for founders buried in repetitive manual work.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup Verification Demo (AUTO-044)</title>
+<style>
+  :root { --navy:#0B2545; --blue:#13315C; --sky:#3FA7D6; --light:#F4F7FB; --ink:#1F2937; --muted:#5B6575; --amber:#B45309; --green:#2E8B57; }
+  * { box-sizing: border-box; }
+  body { font-family: Calibri, Arial, sans-serif; color: var(--ink); margin: 0; background: #fff; line-height: 1.45; }
+  header { background: var(--navy); color: #fff; padding: 24px 28px; }
+  header h1 { font-family: Cambria, Georgia, serif; margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; color: #CADCFC; font-size: 14px; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 20px 48px; }
+  h2 { font-family: Cambria, Georgia, serif; color: var(--navy); font-size: 20px; margin: 28px 0 10px; }
+  .note { background: var(--light); border-left: 0; border-radius: 8px; padding: 12px 16px; color: var(--muted); font-size: 14px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  button { font: inherit; font-weight: bold; padding: 10px 16px; border: 0; border-radius: 6px; cursor: pointer; background: var(--blue); color: #fff; }
+  button.alt { background: var(--amber); }
+  button.ghost { background: #E5E7EB; color: var(--ink); }
+  button:disabled { opacity: .5; cursor: default; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { background: var(--navy); color: #fff; text-align: left; padding: 8px 10px; }
+  td { padding: 8px 10px; border-bottom: 1px solid #E5E7EB; }
+  tr:nth-child(even) td { background: var(--light); }
+  .pill { display: inline-block; padding: 2px 10px; border-radius: 999px; color: #fff; font-size: 12px; font-weight: bold; }
+  .OK { background: var(--green); } .FAILED { background: #B91C1C; } .NEEDS_REVIEW { background: var(--amber); } .MISSING { background: #6B7280; }
+  pre { background: #0F172A; color: #E2E8F0; padding: 14px; border-radius: 8px; font-size: 12.5px; overflow-x: auto; max-height: 300px; white-space: pre-wrap; }
+  .status { font-weight: bold; margin: 10px 0; }
+  .footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+</style>
 </head>
 <body>
-
-<!-- progress rail (signature element) -->
-<nav class="rail" aria-hidden="true">
-  <div class="rail-line"><div class="rail-fill" id="railFill"></div></div>
-  <ul class="rail-dots">
-    <li data-target="hero"><span></span></li>
-    <li data-target="about"><span></span></li>
-    <li data-target="work"><span></span></li>
-    <li data-target="stack"><span></span></li>
-    <li data-target="contact"><span></span></li>
-  </ul>
-</nav>
-
-<header class="topbar">
-  <a href="#hero" class="brand">FAS</a>
-  <nav class="topnav">
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#stack">Stack</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header>
+  <h1>Backup Verification Prototype (AUTO-044)</h1>
+  <p>Browser demo on synthetic data. Mock connectors only. Nothing is sent anywhere.</p>
 </header>
-
 <main>
 
-  <!-- HERO -->
-  <section id="hero" class="hero">
-    <svg class="hero-flow" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path id="flowPath" d="M -50 480 C 150 480 200 200 400 220 C 600 240 620 60 850 60" fill="none" stroke="rgba(79,209,165,0.28)" stroke-width="1.5" stroke-dasharray="4 8"/>
-      <circle class="node n1" cx="-50" cy="480" r="4"/>
-      <circle class="node n2" cx="400" cy="220" r="4"/>
-      <circle class="node n3" cx="850" cy="60" r="5"/>
-      <circle class="pulse" r="4">
-        <animateMotion dur="5s" repeatCount="indefinite" rotate="auto">
-          <mpath href="#flowPath"/>
-        </animateMotion>
-      </circle>
-    </svg>
+  <p class="note">This page repeats the rules from the Python prototype (<code>src/backup_check.py</code>) so it can be run from a link. The Python program is the main prototype. Source and tests: <a href="https://github.com/fareedahadedayo09-prog/backup-verification">GitHub repository</a>.</p>
 
-    <div class="hero-inner">
-      <p class="eyebrow">AI &amp; Automation Systems Builder</p>
-      <h1>Fareedah Adedayo<br>Sanusi</h1>
-      <p class="hero-bio">I build AI-powered automation systems for founders buried in repetitive manual work&mdash;especially in e-commerce and service businesses. From order confirmation and customer support to booking systems and recovery workflows, I design automations that eliminate bottlenecks so businesses can scale without adding more manual operations.</p>
-      <div class="cta-row">
-        <a href="#work" class="btn btn-primary">See My Work</a>
-        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
-      </div>
-    </div>
-  </section>
+  <h2>1. Input: synthetic backup log</h2>
+  <table id="input"></table>
 
-  <!-- ABOUT -->
-  <section id="about" class="about">
-    <div class="section-head">
-      <span class="section-index">01</span>
-      <h2>The background.</h2>
-    </div>
+  <h2>2. Run</h2>
+  <div class="controls">
+    <button id="runNormal">Run normal</button>
+    <button id="runFail" class="ghost">Run with simulated failure</button>
+    <button id="approve" class="alt" disabled>Approve and send alert (mock)</button>
+    <button id="reset" class="ghost">Reset</button>
+  </div>
+  <p class="status" id="status">Not run yet.</p>
 
-    <div class="about-grid">
-      <div class="about-copy">
-        <p>Most business bottlenecks aren&rsquo;t actually business problems&mdash;they&rsquo;re repetitive decisions trapped inside manual workflows.</p>
-        <p>Whether it&rsquo;s confirming every cash-on-delivery order, answering the same customer questions, scheduling appointments, or recovering abandoned carts, these tasks consume hours that founders should spend growing the business. I build AI agents and automation systems that remove those bottlenecks using event-driven workflows, APIs, and modern LLMs.</p>
-        <p>My journey started in robotics through FIRST LEGO League and FIRST Tech Challenge, where I learned systems thinking long before I discovered automation. I later mentored robotics teams and coached a top-10 team at the 2023 FIRST Robotics Morocco Open.</p>
-        <p>Today, I&rsquo;m a self-taught AI Automation Engineer while studying Law, combining structured thinking with practical automation to build systems that businesses actually use.</p>
-      </div>
+  <h2>3. Decisions for target date 2026-12-12</h2>
+  <table id="decisions"></table>
 
-      <ul class="highlight-rail">
-        <li><span class="dot"></span><div><strong>6</strong> automation systems built</div></li>
-        <li><span class="dot"></span><div><strong>4</strong> industries explored &mdash; e-commerce, retail, hospitality &amp; booking, founder operations</div></li>
-        <li><span class="dot"></span><div><strong>100%</strong> self-taught</div></li>
-        <li><span class="dot"></span><div>Built with production-ready tools&mdash;not tutorials</div></li>
-      </ul>
-    </div>
-  </section>
+  <h2>4. Invalid and duplicate rows</h2>
+  <table id="invalid"></table>
 
-  <!-- WORK -->
-  <section id="work" class="work">
-    <div class="section-head">
-      <span class="section-index">02</span>
-      <h2>Things I&rsquo;ve built.</h2>
-      <p class="section-sub">A selection of automation systems across e-commerce, support, scheduling, and founder operations.</p>
-    </div>
+  <h2>5. Run log</h2>
+  <pre id="log">(empty)</pre>
 
-    <div class="project-grid" id="projectGrid"></div>
-  </section>
+  <h2>6. Mock outbox</h2>
+  <pre id="outbox">(nothing sent)</pre>
 
-  <!-- STACK -->
-  <section id="stack" class="stack">
-    <div class="section-head">
-      <span class="section-index">03</span>
-      <h2>Tools I work with.</h2>
-      <p class="section-sub">The platforms and APIs that power most of what I build.</p>
-    </div>
-
-    <div class="stack-groups" id="stackGroups"></div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="contact-inner">
-      <span class="section-index light">04</span>
-      <h2>Let&rsquo;s build something.</h2>
-      <p>Interested in automating repetitive business operations or building AI-powered workflows? I&rsquo;d love to hear about your project.</p>
-      <div class="cta-row">
-        <a href="mailto:fareedahadedayo08@gmail.com" class="btn btn-primary">Send an Email</a>
-        <a href="https://www.linkedin.com/in/fareedah-adedayo-8b7b1729a" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-      </div>
-      <p class="contact-note">GitHub &amp; project screenshots coming soon.</p>
-    </div>
-  </section>
-
+  <div class="footer">Rules: a system is OK only if a valid completed backup exists for the target date. A failed backup is FAILED. A bad row for that system and date is NEEDS_REVIEW. No row is MISSING.</div>
 </main>
 
-<footer class="footer">
-  <p>Fareedah Adedayo Sanusi &copy; 2026. All rights reserved.</p>
-</footer>
+<script>
+const TARGET = "2026-12-12";
+const EXPECTED = ["crm-db", "billing-db", "file-store", "hr-db", "web-assets"];
+const RAW = [
+  { backup_id: "B001", system: "crm-db", backup_date: "2026-12-12", status: "completed", size_mb: "2048" },
+  { backup_id: "B002", system: "billing-db", backup_date: "2026-12-12", status: "completed", size_mb: "512" },
+  { backup_id: "B003", system: "file-store", backup_date: "2026-12-12", status: "failed", size_mb: "0" },
+  { backup_id: "B004", system: "crm-db", backup_date: "2026-12-12", status: "completed", size_mb: "2051" },
+  { backup_id: "B005", system: "hr-db", backup_date: "2026-12-12", status: "", size_mb: "300" },
+];
+const REQUIRED = ["backup_id", "system", "backup_date", "status", "size_mb"];
+const VALID_STATUS = ["completed", "failed"];
+const MAX_ATTEMPTS = 3;
 
-<script src="script.js"></script>
+let logLines = [], outbox = [], pending = null, state = { ran: false };
+
+const f = (row, k) => ((row[k] ?? "") + "").trim();
+const now = () => new Date().toISOString().slice(11, 19);
+function log(event, details) {
+  logLines.push(`${now()}  [${event}] ${JSON.stringify(details || {})}`);
+}
+
+function validate(row) {
+  const p = [];
+  for (const k of REQUIRED) if (!f(row, k)) p.push(`missing ${k}`);
+  if (f(row, "status") && !VALID_STATUS.includes(f(row, "status"))) p.push(`unknown status '${f(row, "status")}'`);
+  if (f(row, "size_mb") && !/^\d+$/.test(f(row, "size_mb"))) p.push("size_mb is not a whole number");
+  if (f(row, "backup_date") && !/^\d{4}-\d{2}-\d{2}$/.test(f(row, "backup_date"))) p.push("backup_date is not YYYY-MM-DD");
+  return p;
+}
+
+function readWithRetries(simulateFailure) {
+  let calls = 0;
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    calls++;
+    if (simulateFailure && calls === 1) {
+      log("step_failed", { step: "read_backup_metadata", attempt, error: "simulated transient read failure" });
+      continue;
+    }
+    log("step_ok", { step: "read_backup_metadata", attempt });
+    return RAW;
+  }
+  log("step_gave_up", { step: "read_backup_metadata", attempts: MAX_ATTEMPTS });
+  return null;
+}
+
+function run(simulateFailure) {
+  logLines = []; outbox = outbox.slice(); pending = null;
+  log("run_start", { trigger: "browser", target_date: TARGET, simulate_failure: simulateFailure });
+  const rows = readWithRetries(simulateFailure);
+  if (!rows) { log("run_aborted", { reason: "read failed after 3 attempts" }); return render(null); }
+
+  const valid = [], invalid = [], seen = new Set(), duplicates = [];
+  for (const row of rows) {
+    const problems = validate(row);
+    if (problems.length) { invalid.push({ ...row, problems: problems.join("; ") }); continue; }
+    const key = f(row, "system") + "|" + f(row, "backup_date");
+    if (seen.has(key)) { duplicates.push(row); log("duplicate_skipped", { backup_id: f(row, "backup_id") }); continue; }
+    seen.add(key); valid.push(row);
+  }
+  for (const r of invalid) log("invalid_routed", { backup_id: f(r, "backup_id"), problems: r.problems });
+
+  const decisions = EXPECTED.map((system) => {
+    const vm = valid.filter(r => f(r, "system") === system && f(r, "backup_date") === TARGET);
+    const im = invalid.filter(r => f(r, "system") === system && f(r, "backup_date") === TARGET);
+    const completed = vm.find(r => f(r, "status") === "completed");
+    let result, id;
+    if (completed) { result = "OK"; id = f(completed, "backup_id"); }
+    else if (vm.length) { result = "FAILED"; id = f(vm[0], "backup_id"); }
+    else if (im.length) { result = "NEEDS_REVIEW"; id = f(im[0], "backup_id"); }
+    else { result = "MISSING"; id = ""; }
+    log("decision", { system, result, backup_id: id });
+    return { system, result, backup_id: id };
+  });
+
+  const items = decisions.filter(d => d.result !== "OK");
+  if (items.length) {
+    pending = { target_date: TARGET, status: "PENDING_APPROVAL", items };
+    log("awaiting_approval", { items: items.length, next_step: "click Approve" });
+  } else {
+    log("run_complete", { alert: "none needed" });
+  }
+  state.ran = true;
+  render({ decisions, invalid, duplicates });
+}
+
+function approve() {
+  if (!pending) return;
+  const alert = { ...pending, status: "APPROVED_SENT_TO_MOCK" };
+  outbox.push(`${now()} ${JSON.stringify(alert)}`);
+  log("alert_sent_to_mock_outbox", { items: alert.items.length });
+  pending = null;
+  render(lastResult);
+}
+
+let lastResult = null;
+function render(result) {
+  if (result) lastResult = result;
+  const r = lastResult;
+
+  document.getElementById("input").innerHTML =
+    "<tr><th>backup_id</th><th>system</th><th>backup_date</th><th>status</th><th>size_mb</th></tr>" +
+    RAW.map(x => `<tr><td>${x.backup_id}</td><td>${x.system}</td><td>${x.backup_date}</td><td>${x.status || "<i>(empty)</i>"}</td><td>${x.size_mb}</td></tr>`).join("");
+
+  if (!r) {
+    document.getElementById("decisions").innerHTML = "";
+    document.getElementById("invalid").innerHTML = "";
+  } else {
+    document.getElementById("decisions").innerHTML =
+      "<tr><th>System</th><th>Result</th><th>Backup</th></tr>" +
+      r.decisions.map(d => `<tr><td>${d.system}</td><td><span class="pill ${d.result}">${d.result}</span></td><td>${d.backup_id || "(none)"}</td></tr>`).join("");
+    const rows = [...r.invalid.map(x => ({ id: x.backup_id, kind: "Invalid", why: x.problems })),
+                  ...r.duplicates.map(x => ({ id: x.backup_id, kind: "Duplicate", why: "repeat of an earlier system and date; skipped" }))];
+    document.getElementById("invalid").innerHTML =
+      "<tr><th>backup_id</th><th>Kind</th><th>Reason</th></tr>" +
+      (rows.length ? rows.map(x => `<tr><td>${x.id}</td><td>${x.kind}</td><td>${x.why}</td></tr>`).join("") : "<tr><td colspan=3>None</td></tr>");
+  }
+
+  document.getElementById("log").textContent = logLines.join("\n") || "(empty)";
+  document.getElementById("outbox").textContent = outbox.join("\n") || "(nothing sent)";
+  document.getElementById("approve").disabled = !pending;
+  document.getElementById("status").textContent = !state.ran ? "Not run yet." :
+    pending ? "Alert is held. Click Approve to send it to the mock outbox." :
+    "Run complete. No alert needed.";
+}
+
+document.getElementById("runNormal").onclick = () => run(false);
+document.getElementById("runFail").onclick = () => run(true);
+document.getElementById("approve").onclick = approve;
+document.getElementById("reset").onclick = () => {
+  logLines = []; outbox = []; pending = null; lastResult = null; state.ran = false;
+  render(null);
+};
+render(null);
+</script>
 </body>
 </html>
