@@ -1,0 +1,6 @@
+backup_id,system,backup_date,status,size_mb
+B001,crm-db,2026-12-12,completed,2048
+B002,billing-db,2026-12-12,completed,512
+B003,file-store,2026-12-12,failed,0
+B004,crm-db,2026-12-12,completed,2051
+B005,hr-db,2026-12-12,,300
