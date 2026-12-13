@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fareedah Adedayo Sanusi | AI &amp; Automation Systems Builder</title>
+<meta name="description" content="Fareedah Adedayo Sanusi — AI &amp; Automation Systems Builder. I build AI-powered automation systems for founders buried in repetitive manual work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- progress rail (signature element) -->
+<nav class="rail" aria-hidden="true">
+  <div class="rail-line"><div class="rail-fill" id="railFill"></div></div>
+  <ul class="rail-dots">
+    <li data-target="hero"><span></span></li>
+    <li data-target="about"><span></span></li>
+    <li data-target="work"><span></span></li>
+    <li data-target="stack"><span></span></li>
+    <li data-target="contact"><span></span></li>
+  </ul>
+</nav>
+
+<header class="topbar">
+  <a href="#hero" class="brand">FAS</a>
+  <nav class="topnav">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <svg class="hero-flow" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path id="flowPath" d="M -50 480 C 150 480 200 200 400 220 C 600 240 620 60 850 60" fill="none" stroke="rgba(79,209,165,0.28)" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <circle class="node n1" cx="-50" cy="480" r="4"/>
+      <circle class="node n2" cx="400" cy="220" r="4"/>
+      <circle class="node n3" cx="850" cy="60" r="5"/>
+      <circle class="pulse" r="4">
+        <animateMotion dur="5s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#flowPath"/>
+        </animateMotion>
+      </circle>
+    </svg>
+
+    <div class="hero-inner">
+      <p class="eyebrow">AI &amp; Automation Systems Builder</p>
+      <h1>Fareedah Adedayo<br>Sanusi</h1>
+      <p class="hero-bio">I build AI-powered automation systems for founders buried in repetitive manual work&mdash;especially in e-commerce and service businesses. From order confirmation and customer support to booking systems and recovery workflows, I design automations that eliminate bottlenecks so businesses can scale without adding more manual operations.</p>
+      <div class="cta-row">
+        <a href="#work" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="section-head">
+      <span class="section-index">01</span>
+      <h2>The background.</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>Most business bottlenecks aren&rsquo;t actually business problems&mdash;they&rsquo;re repetitive decisions trapped inside manual workflows.</p>
+        <p>Whether it&rsquo;s confirming every cash-on-delivery order, answering the same customer questions, scheduling appointments, or recovering abandoned carts, these tasks consume hours that founders should spend growing the business. I build AI agents and automation systems that remove those bottlenecks using event-driven workflows, APIs, and modern LLMs.</p>
+        <p>My journey started in robotics through FIRST LEGO League and FIRST Tech Challenge, where I learned systems thinking long before I discovered automation. I later mentored robotics teams and coached a top-10 team at the 2023 FIRST Robotics Morocco Open.</p>
+        <p>Today, I&rsquo;m a self-taught AI Automation Engineer while studying Law, combining structured thinking with practical automation to build systems that businesses actually use.</p>
+      </div>
+
+      <ul class="highlight-rail">
+        <li><span class="dot"></span><div><strong>6</strong> automation systems built</div></li>
+        <li><span class="dot"></span><div><strong>4</strong> industries explored &mdash; e-commerce, retail, hospitality &amp; booking, founder operations</div></li>
+        <li><span class="dot"></span><div><strong>100%</strong> self-taught</div></li>
+        <li><span class="dot"></span><div>Built with production-ready tools&mdash;not tutorials</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="work">
+    <div class="section-head">
+      <span class="section-index">02</span>
+      <h2>Things I&rsquo;ve built.</h2>
+      <p class="section-sub">A selection of automation systems across e-commerce, support, scheduling, and founder operations.</p>
+    </div>
+
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" class="stack">
+    <div class="section-head">
+      <span class="section-index">03</span>
+      <h2>Tools I work with.</h2>
+      <p class="section-sub">The platforms and APIs that power most of what I build.</p>
+    </div>
+
+    <div class="stack-groups" id="stackGroups"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+      <span class="section-index light">04</span>
+      <h2>Let&rsquo;s build something.</h2>
+      <p>Interested in automating repetitive business operations or building AI-powered workflows? I&rsquo;d love to hear about your project.</p>
+      <div class="cta-row">
+        <a href="mailto:fareedahadedayo08@gmail.com" class="btn btn-primary">Send an Email</a>
+        <a href="https://www.linkedin.com/in/fareedah-adedayo-8b7b1729a" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      </div>
+      <p class="contact-note">GitHub &amp; project screenshots coming soon.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Fareedah Adedayo Sanusi &copy; 2026. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
